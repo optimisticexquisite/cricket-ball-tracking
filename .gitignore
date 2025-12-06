@@ -1,0 +1,12 @@
+code/cricket_ball_data/
+code/match_data/
+code/picked_frames/
+code/picked_frames_vis/
+code/videos/picked_frames/
+code/runs/detect/predict2/2.avi
+
+code/runs/detect/predict/2.avi
+code/runs/detect/cricket_ball_yolov8l/weights/best.pt
+code/runs/detect/cricket_ball_yolov8l/weights/last.pt
+code/runs/detect/cricket_ball_yolov8l2/weights/best.pt
+code/runs/detect/cricket_ball_yolov8l2/weights/last.pt

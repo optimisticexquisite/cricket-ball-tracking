@@ -1,0 +1,7 @@
+path: cricket_ball_data  # root of your dataset
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: ball

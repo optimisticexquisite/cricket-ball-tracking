@@ -1,0 +1,6 @@
+path: match_data
+train: images        # or train/images if you decide to split
+val: images          # can reuse same set initially
+
+names:
+  0: ball
